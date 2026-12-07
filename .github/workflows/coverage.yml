@@ -18,24 +18,32 @@ jobs:
         include:
           - python: '3.10'
             django: 'Django>=5.2,<5.3'
-            ninja: 'django-ninja>=1.7,<1.8'
+            ninja: 'django-ninja>=1.8,<1.9'
             lock: django52
           - python: '3.11'
             django: 'Django>=5.2,<5.3'
-            ninja: 'django-ninja>=1.7,<1.8'
+            ninja: 'django-ninja>=1.8,<1.9'
             lock: django52
           - python: '3.12'
             django: 'Django>=5.2,<5.3'
-            ninja: 'django-ninja>=1.7,<1.8'
+            ninja: 'django-ninja>=1.8,<1.9'
             lock: django52
           - python: '3.13'
             django: 'Django>=5.2,<5.3'
-            ninja: 'django-ninja>=1.7,<1.8'
+            ninja: 'django-ninja>=1.8,<1.9'
             lock: django52
           - python: '3.14'
             django: 'Django>=6.0,<6.1'
-            ninja: 'django-ninja>=1.7,<1.8'
+            ninja: 'django-ninja>=1.8,<1.9'
             lock: django60
+          - python: '3.12'
+            django: 'Django>=6.1,<6.2'
+            ninja: 'django-ninja>=1.8,<1.9'
+            lock: django61
+          - python: '3.14'
+            django: 'Django>=6.1,<6.2'
+            ninja: 'django-ninja>=1.8,<1.9'
+            lock: django61
           - python: '3.10'
             django: 'Django==5.2'
             ninja: 'django-ninja==1.7.0'

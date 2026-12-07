@@ -26,14 +26,17 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3 :: Only",
     "Framework :: Django",
+    "Framework :: Django :: 5.2",
+    "Framework :: Django :: 6.0",
+    "Framework :: Django :: 6.1",
     "Framework :: AsyncIO",
     "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
     "Topic :: Internet :: WWW/HTTP",
 ]
 requires-python = ">=3.10, <3.15"
 dependencies = [
-    "Django >=5.2, <6.1",
-    "django-ninja >=1.7.0, <1.8.0",
+    "Django >=5.2, <6.2",
+    "django-ninja >=1.7.0, <1.9.0",
     "joserfc >=1.0.0, < 1.5.0",
     "orjson >= 3.10.7, < 4.0.0",
 ]

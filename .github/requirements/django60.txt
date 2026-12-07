@@ -502,17 +502,17 @@ distlib==0.4.3 \
     --hash=sha256:4b0ce306c966eb73bc3a7b6abad017c556dadd92c44701562cd528ac7fde4d5b \
     --hash=sha256:f152097224a0ae24be5a0f6bae1b9359af82133bce63f98a95f86cae1aede9ed
     # via virtualenv
-django==6.0.8 \
-    --hash=sha256:9b98b7e1902e0e575ea4f42c175fc9512784f7f2580898286aee3388b322219d \
-    --hash=sha256:cb0bd962d27fc866f3c514b20aae6a7df56ec80b488f9899da46d675cd051526
+django==6.0.11 \
+    --hash=sha256:409d1ecf060c390f3538f782bfdd89c459152f477b530eb0285d1e73d17561ed \
+    --hash=sha256:54959d52de552eca94266c7d1ca5eff780245457432b0e8c4b26d43637bbc04e
     # via
     #   -r .github/requirements/django60.in
     #   adrf
     #   django-ninja
     #   djangorestframework
-django-ninja==1.7.1 \
-    --hash=sha256:2183ee5426a8c95bfabae1b7f60c471a56c48022296eaaf1cc54b00010b07ee6 \
-    --hash=sha256:61137e9fbb97ca15a92cdbfdcf9f6a738464b328c6cb11090faf17042035ec69
+django-ninja==1.8.0 \
+    --hash=sha256:0f043a1aebd2c45e2a124a83e5bd0961491b18cdf81ea57c6abd80607b2c6ef8 \
+    --hash=sha256:132f37a36ac5ec9569fdc141da6984c1806bdd08af36f855980fab6cdcb10038
     # via -r .github/requirements/django60.in
 djangorestframework==3.18.1 \
     --hash=sha256:605d79fa2ec2f02905492e5ea13d903c2d842d0b4c915a57f7bf02ab9f3c91dd \

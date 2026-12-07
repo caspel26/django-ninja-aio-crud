@@ -8,6 +8,7 @@
 
 | # | Task | File(s) | Version | Description |
 |---|------|---------|---------|-------------|
+| 39 | ~~Django 6.1 / Ninja 1.8 support~~ | `pyproject.toml`, CI dependency locks | v3.0.3 | Verify the latest stable releases with SQLite, PostgreSQL and library integration tests while retaining the minimum supported versions. |
 | 1 | ~~Bounded `_relation_cache`~~ | `models/utils.py` | v2.25.0 | LRU cache (`maxsize=512`). |
 | 2 | ~~Mutable default arguments~~ | `schemas/helpers.py` | — | Not a bug: Pydantic v2 deep-copies. |
 | 3 | ~~Bulk operations~~ | `models/utils.py`, `views/api.py` | v2.27.0 | Bulk create/update/delete with partial success. |

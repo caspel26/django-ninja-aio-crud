@@ -23,6 +23,9 @@ jobs:
           - python: '3.14'
             django: 'Django>=6.0,<6.1'
             lock: django60
+          - python: '3.14'
+            django: 'Django>=6.1,<6.2'
+            lock: django61
     services:
       postgres:
         image: postgres:17

@@ -1,5 +1,41 @@
 # 📋 Release Notes
 
+## 🏷️ [v3.0.3] - 2026-12-07
+
+---
+
+### ✨ New Features
+
+#### 📦 Django 6.1 and Django Ninja 1.8 Support
+> `pyproject.toml`
+
+Added support for Django 6.1 and Django Ninja 1.8, verified with Django 6.1.4 and Django Ninja 1.8.0. Existing Django 5.2 LTS, Django 6.0 and Django Ninja 1.7 support is retained. Django 6.1 requires Python 3.12 or newer; Python 3.10 and 3.11 continue to use Django 5.2 LTS.
+
+---
+
+### 🔧 Improvements
+
+The compatibility matrix now exercises Ninja 1.8 across supported Django series, Django 6.1 on Python 3.12 and 3.14, and PostgreSQL integration on Django 6.1. The minimum Django 5.2 / Ninja 1.7.0 combination remains covered. CI dependency locks and the development lockfile have been updated.
+
+---
+
+### 📚 Documentation
+
+Updated installation requirements and release version choices to include the new supported versions.
+
+---
+
+### 🎯 Summary
+
+This release expands framework compatibility without changing the public CRUD API.
+
+**Key benefits:**
+- ✅ Support for Django 6.1 and Django Ninja 1.8.
+- 🔄 Continued support for existing Django and Ninja versions.
+- 🛡️ Repeatable compatibility checks for SQLite, PostgreSQL and sync/async integrations.
+
+---
+
 ## 🏷️ [v3.0.2] - 2026-11-20
 
 ---
