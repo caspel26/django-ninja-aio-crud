@@ -1,379 +1,379 @@
 {
   "runs": [
     {
-      "timestamp": "2026-11-20T12:53:01.115688",
+      "timestamp": "2026-12-07T11:17:11.527636",
       "python_version": "3.14.10",
       "results": {
         "Django Ninja AIO": {
           "bulk_serialization_100": {
             "iterations": 50,
-            "min_ms": 0.9059,
-            "max_ms": 1.3541,
-            "avg_ms": 0.941,
-            "median_ms": 0.9264
+            "min_ms": 1.8857,
+            "max_ms": 2.4616,
+            "avg_ms": 1.9944,
+            "median_ms": 1.9876
           },
           "bulk_serialization_500": {
             "iterations": 20,
-            "min_ms": 4.0885,
-            "max_ms": 4.6866,
-            "avg_ms": 4.2032,
-            "median_ms": 4.1838
+            "min_ms": 7.8874,
+            "max_ms": 9.4662,
+            "avg_ms": 8.1977,
+            "median_ms": 8.1538
           },
           "complex_async_query": {
             "iterations": 100,
-            "min_ms": 0.5111,
-            "max_ms": 2.383,
-            "avg_ms": 0.5513,
-            "median_ms": 0.5292
+            "min_ms": 1.0937,
+            "max_ms": 3.7912,
+            "avg_ms": 1.1683,
+            "median_ms": 1.1266
           },
           "create": {
             "iterations": 50,
-            "min_ms": 0.2915,
-            "max_ms": 1.0877,
-            "avg_ms": 0.3302,
-            "median_ms": 0.3051
+            "min_ms": 0.8069,
+            "max_ms": 1.4947,
+            "avg_ms": 0.8855,
+            "median_ms": 0.8664
           },
           "delete": {
             "iterations": 50,
-            "min_ms": 0.3653,
-            "max_ms": 1.0701,
-            "avg_ms": 0.4106,
-            "median_ms": 0.3905
+            "min_ms": 0.8962,
+            "max_ms": 1.4905,
+            "avg_ms": 0.9449,
+            "median_ms": 0.9243
           },
           "filter": {
             "iterations": 100,
-            "min_ms": 0.2234,
-            "max_ms": 0.5541,
-            "avg_ms": 0.2402,
-            "median_ms": 0.233
+            "min_ms": 0.5251,
+            "max_ms": 0.8668,
+            "avg_ms": 0.5631,
+            "median_ms": 0.5577
           },
           "list": {
             "iterations": 100,
-            "min_ms": 0.3454,
-            "max_ms": 0.9102,
-            "avg_ms": 0.3665,
-            "median_ms": 0.3544
+            "min_ms": 0.6754,
+            "max_ms": 0.935,
+            "avg_ms": 0.7113,
+            "median_ms": 0.7047
           },
           "many_to_many": {
             "iterations": 100,
-            "min_ms": 0.6715,
-            "max_ms": 2.8998,
-            "avg_ms": 0.7374,
-            "median_ms": 0.7011
+            "min_ms": 1.3578,
+            "max_ms": 4.2409,
+            "avg_ms": 1.4626,
+            "median_ms": 1.4056
           },
           "nested_relations": {
             "iterations": 100,
-            "min_ms": 0.4017,
-            "max_ms": 0.8011,
-            "avg_ms": 0.5066,
-            "median_ms": 0.5151
+            "min_ms": 0.8546,
+            "max_ms": 1.514,
+            "avg_ms": 0.9629,
+            "median_ms": 0.9033
           },
           "relation_serialization": {
             "iterations": 100,
-            "min_ms": 0.3166,
-            "max_ms": 0.5608,
-            "avg_ms": 0.3363,
-            "median_ms": 0.3311
+            "min_ms": 0.758,
+            "max_ms": 1.0425,
+            "avg_ms": 0.8091,
+            "median_ms": 0.7987
           },
           "retrieve": {
             "iterations": 100,
-            "min_ms": 0.2514,
-            "max_ms": 0.458,
-            "avg_ms": 0.2646,
-            "median_ms": 0.2585
+            "min_ms": 0.6207,
+            "max_ms": 0.8241,
+            "avg_ms": 0.6789,
+            "median_ms": 0.6713
           },
           "reverse_relations": {
             "iterations": 100,
-            "min_ms": 0.8191,
-            "max_ms": 2.6883,
-            "avg_ms": 0.9401,
-            "median_ms": 0.8711
+            "min_ms": 1.809,
+            "max_ms": 4.5296,
+            "avg_ms": 2.041,
+            "median_ms": 1.937
           },
           "update": {
             "iterations": 50,
-            "min_ms": 0.5289,
-            "max_ms": 1.1518,
-            "avg_ms": 0.5711,
-            "median_ms": 0.5497
+            "min_ms": 1.2079,
+            "max_ms": 1.7501,
+            "avg_ms": 1.3042,
+            "median_ms": 1.2598
           }
         },
         "Django Ninja": {
           "bulk_serialization_100": {
             "iterations": 50,
-            "min_ms": 0.5557,
-            "max_ms": 0.6874,
-            "avg_ms": 0.5733,
-            "median_ms": 0.57
+            "min_ms": 1.2167,
+            "max_ms": 1.479,
+            "avg_ms": 1.2656,
+            "median_ms": 1.2472
           },
           "bulk_serialization_500": {
             "iterations": 20,
-            "min_ms": 2.3538,
-            "max_ms": 3.6718,
-            "avg_ms": 2.5386,
-            "median_ms": 2.3871
+            "min_ms": 4.695,
+            "max_ms": 5.1355,
+            "avg_ms": 4.8971,
+            "median_ms": 4.8924
           },
           "complex_async_query": {
             "iterations": 100,
-            "min_ms": 0.3517,
-            "max_ms": 0.4799,
-            "avg_ms": 0.3644,
-            "median_ms": 0.361
+            "min_ms": 0.7819,
+            "max_ms": 0.9343,
+            "avg_ms": 0.824,
+            "median_ms": 0.8181
           },
           "create": {
             "iterations": 50,
-            "min_ms": 0.1323,
-            "max_ms": 0.2843,
-            "avg_ms": 0.1439,
-            "median_ms": 0.1382
+            "min_ms": 0.3438,
+            "max_ms": 0.519,
+            "avg_ms": 0.3807,
+            "median_ms": 0.3765
           },
           "delete": {
             "iterations": 50,
-            "min_ms": 0.3857,
-            "max_ms": 0.5398,
-            "avg_ms": 0.4076,
-            "median_ms": 0.4034
+            "min_ms": 0.7608,
+            "max_ms": 0.9353,
+            "avg_ms": 0.8004,
+            "median_ms": 0.7971
           },
           "filter": {
             "iterations": 100,
-            "min_ms": 0.1986,
-            "max_ms": 0.302,
-            "avg_ms": 0.2094,
-            "median_ms": 0.2059
+            "min_ms": 0.4587,
+            "max_ms": 0.5765,
+            "avg_ms": 0.4927,
+            "median_ms": 0.488
           },
           "list": {
             "iterations": 100,
-            "min_ms": 0.2468,
-            "max_ms": 0.3873,
-            "avg_ms": 0.2887,
-            "median_ms": 0.285
+            "min_ms": 0.4967,
+            "max_ms": 0.8386,
+            "avg_ms": 0.545,
+            "median_ms": 0.5272
           },
           "many_to_many": {
             "iterations": 100,
-            "min_ms": 0.5322,
-            "max_ms": 1.0159,
-            "avg_ms": 0.5841,
-            "median_ms": 0.5636
+            "min_ms": 1.1104,
+            "max_ms": 2.0597,
+            "avg_ms": 1.1775,
+            "median_ms": 1.1526
           },
           "nested_relations": {
             "iterations": 100,
-            "min_ms": 0.2405,
-            "max_ms": 0.8087,
-            "avg_ms": 0.2612,
-            "median_ms": 0.2504
+            "min_ms": 0.5042,
+            "max_ms": 0.7403,
+            "avg_ms": 0.597,
+            "median_ms": 0.5988
           },
           "relation_serialization": {
             "iterations": 100,
-            "min_ms": 0.2122,
-            "max_ms": 0.3386,
-            "avg_ms": 0.2239,
-            "median_ms": 0.2196
+            "min_ms": 0.5013,
+            "max_ms": 0.6979,
+            "avg_ms": 0.5388,
+            "median_ms": 0.5305
           },
           "retrieve": {
             "iterations": 100,
-            "min_ms": 0.1692,
-            "max_ms": 0.2519,
-            "avg_ms": 0.177,
-            "median_ms": 0.1733
+            "min_ms": 0.4117,
+            "max_ms": 0.5542,
+            "avg_ms": 0.4438,
+            "median_ms": 0.4388
           },
           "reverse_relations": {
             "iterations": 100,
-            "min_ms": 0.5963,
-            "max_ms": 1.1349,
-            "avg_ms": 0.6493,
-            "median_ms": 0.6208
+            "min_ms": 1.4454,
+            "max_ms": 2.9447,
+            "avg_ms": 1.6709,
+            "median_ms": 1.6086
           },
           "update": {
             "iterations": 50,
-            "min_ms": 0.3535,
-            "max_ms": 0.5335,
-            "avg_ms": 0.3716,
-            "median_ms": 0.3646
+            "min_ms": 0.8329,
+            "max_ms": 1.1934,
+            "avg_ms": 0.8941,
+            "median_ms": 0.8695
           }
         },
         "ADRF": {
           "bulk_serialization_100": {
             "iterations": 50,
-            "min_ms": 48.6362,
-            "max_ms": 101.3303,
-            "avg_ms": 56.8049,
-            "median_ms": 54.8
+            "min_ms": 137.2925,
+            "max_ms": 174.2472,
+            "avg_ms": 152.7919,
+            "median_ms": 151.81
           },
           "bulk_serialization_500": {
             "iterations": 20,
-            "min_ms": 243.8827,
-            "max_ms": 296.8503,
-            "avg_ms": 273.2668,
-            "median_ms": 272.9021
+            "min_ms": 699.9363,
+            "max_ms": 855.6879,
+            "avg_ms": 750.5041,
+            "median_ms": 746.6604
           },
           "complex_async_query": {
             "iterations": 100,
-            "min_ms": 14.9977,
-            "max_ms": 20.4409,
-            "avg_ms": 17.6356,
-            "median_ms": 17.7817
+            "min_ms": 41.3087,
+            "max_ms": 53.5877,
+            "avg_ms": 45.7434,
+            "median_ms": 44.6463
           },
           "create": {
             "iterations": 50,
-            "min_ms": 0.9212,
-            "max_ms": 1.3766,
-            "avg_ms": 1.0696,
-            "median_ms": 1.0846
+            "min_ms": 2.2315,
+            "max_ms": 3.1811,
+            "avg_ms": 2.4009,
+            "median_ms": 2.3645
           },
           "delete": {
             "iterations": 50,
-            "min_ms": 0.3074,
-            "max_ms": 0.5,
-            "avg_ms": 0.328,
-            "median_ms": 0.32
+            "min_ms": 0.7557,
+            "max_ms": 0.9113,
+            "avg_ms": 0.7996,
+            "median_ms": 0.7967
           },
           "filter": {
             "iterations": 100,
-            "min_ms": 0.9133,
-            "max_ms": 1.4563,
-            "avg_ms": 0.9875,
-            "median_ms": 0.9486
+            "min_ms": 2.1382,
+            "max_ms": 3.1238,
+            "avg_ms": 2.2572,
+            "median_ms": 2.2184
           },
           "list": {
             "iterations": 100,
-            "min_ms": 10.108,
-            "max_ms": 14.1629,
-            "avg_ms": 11.2812,
-            "median_ms": 10.7119
+            "min_ms": 28.4456,
+            "max_ms": 37.2351,
+            "avg_ms": 32.7203,
+            "median_ms": 33.936
           },
           "many_to_many": {
             "iterations": 100,
-            "min_ms": 4.1162,
-            "max_ms": 5.5421,
-            "avg_ms": 4.493,
-            "median_ms": 4.3729
+            "min_ms": 10.3699,
+            "max_ms": 14.8619,
+            "avg_ms": 12.8942,
+            "median_ms": 13.14
           },
           "nested_relations": {
             "iterations": 100,
-            "min_ms": 1.2914,
-            "max_ms": 1.9588,
-            "avg_ms": 1.4639,
-            "median_ms": 1.4166
+            "min_ms": 3.1254,
+            "max_ms": 5.1213,
+            "avg_ms": 3.6305,
+            "median_ms": 3.4144
           },
           "relation_serialization": {
             "iterations": 100,
-            "min_ms": 1.2106,
-            "max_ms": 2.0975,
-            "avg_ms": 1.3978,
-            "median_ms": 1.291
+            "min_ms": 2.9963,
+            "max_ms": 5.3021,
+            "avg_ms": 3.4045,
+            "median_ms": 3.2148
           },
           "retrieve": {
             "iterations": 100,
-            "min_ms": 0.8518,
-            "max_ms": 1.4276,
-            "avg_ms": 0.9779,
-            "median_ms": 1.0241
+            "min_ms": 2.0494,
+            "max_ms": 3.1684,
+            "avg_ms": 2.3109,
+            "median_ms": 2.2345
           },
           "reverse_relations": {
             "iterations": 100,
-            "min_ms": 15.7407,
-            "max_ms": 25.0614,
-            "avg_ms": 18.4583,
-            "median_ms": 17.8369
+            "min_ms": 43.5622,
+            "max_ms": 56.4707,
+            "avg_ms": 49.8299,
+            "median_ms": 49.5402
           },
           "update": {
             "iterations": 50,
-            "min_ms": 1.1267,
-            "max_ms": 1.6292,
-            "avg_ms": 1.1951,
-            "median_ms": 1.1674
+            "min_ms": 2.7571,
+            "max_ms": 4.4155,
+            "avg_ms": 3.2232,
+            "median_ms": 3.3052
           }
         },
         "FastAPI": {
           "bulk_serialization_100": {
             "iterations": 50,
-            "min_ms": 0.7508,
-            "max_ms": 1.7712,
-            "avg_ms": 0.8004,
-            "median_ms": 0.77
+            "min_ms": 1.4843,
+            "max_ms": 3.7832,
+            "avg_ms": 1.6362,
+            "median_ms": 1.5576
           },
           "bulk_serialization_500": {
             "iterations": 20,
-            "min_ms": 2.9965,
-            "max_ms": 4.13,
-            "avg_ms": 3.1469,
-            "median_ms": 3.076
+            "min_ms": 6.2965,
+            "max_ms": 7.4639,
+            "avg_ms": 6.538,
+            "median_ms": 6.4613
           },
           "complex_async_query": {
             "iterations": 100,
-            "min_ms": 0.4003,
-            "max_ms": 0.776,
-            "avg_ms": 0.4225,
-            "median_ms": 0.4146
+            "min_ms": 0.8652,
+            "max_ms": 1.9807,
+            "avg_ms": 0.9133,
+            "median_ms": 0.8951
           },
           "create": {
             "iterations": 50,
-            "min_ms": 0.127,
-            "max_ms": 0.4364,
-            "avg_ms": 0.1481,
-            "median_ms": 0.1315
+            "min_ms": 0.334,
+            "max_ms": 0.4621,
+            "avg_ms": 0.3622,
+            "median_ms": 0.3567
           },
           "delete": {
             "iterations": 50,
-            "min_ms": 0.3054,
-            "max_ms": 0.4822,
-            "avg_ms": 0.3246,
-            "median_ms": 0.3172
+            "min_ms": 0.7477,
+            "max_ms": 0.9113,
+            "avg_ms": 0.7948,
+            "median_ms": 0.7918
           },
           "filter": {
             "iterations": 100,
-            "min_ms": 0.2196,
-            "max_ms": 0.3893,
-            "avg_ms": 0.2376,
-            "median_ms": 0.2312
+            "min_ms": 0.473,
+            "max_ms": 0.7786,
+            "avg_ms": 0.5069,
+            "median_ms": 0.5018
           },
           "list": {
             "iterations": 100,
-            "min_ms": 0.2592,
-            "max_ms": 0.4561,
-            "avg_ms": 0.2713,
-            "median_ms": 0.2667
+            "min_ms": 0.5581,
+            "max_ms": 1.9371,
+            "avg_ms": 0.6103,
+            "median_ms": 0.5876
           },
           "many_to_many": {
             "iterations": 100,
-            "min_ms": 0.4967,
-            "max_ms": 0.9376,
-            "avg_ms": 0.5301,
-            "median_ms": 0.5202
+            "min_ms": 1.15,
+            "max_ms": 2.207,
+            "avg_ms": 1.2598,
+            "median_ms": 1.2209
           },
           "nested_relations": {
             "iterations": 100,
-            "min_ms": 0.2241,
-            "max_ms": 0.3673,
-            "avg_ms": 0.2345,
-            "median_ms": 0.2299
+            "min_ms": 0.5216,
+            "max_ms": 0.7974,
+            "avg_ms": 0.587,
+            "median_ms": 0.5734
           },
           "relation_serialization": {
             "iterations": 100,
-            "min_ms": 0.2186,
-            "max_ms": 0.3455,
-            "avg_ms": 0.2298,
-            "median_ms": 0.2246
+            "min_ms": 0.5205,
+            "max_ms": 2.649,
+            "avg_ms": 0.5923,
+            "median_ms": 0.5578
           },
           "retrieve": {
             "iterations": 100,
-            "min_ms": 0.1729,
-            "max_ms": 0.3816,
-            "avg_ms": 0.1901,
-            "median_ms": 0.1792
+            "min_ms": 0.4266,
+            "max_ms": 0.6584,
+            "avg_ms": 0.4701,
+            "median_ms": 0.4546
           },
           "reverse_relations": {
             "iterations": 100,
-            "min_ms": 0.7196,
-            "max_ms": 1.6526,
-            "avg_ms": 0.8307,
-            "median_ms": 0.8128
+            "min_ms": 1.5929,
+            "max_ms": 3.1822,
+            "avg_ms": 1.7347,
+            "median_ms": 1.6431
           },
           "update": {
             "iterations": 50,
-            "min_ms": 0.3484,
-            "max_ms": 0.5553,
-            "avg_ms": 0.3663,
-            "median_ms": 0.3569
+            "min_ms": 0.9807,
+            "max_ms": 1.2969,
+            "avg_ms": 1.0189,
+            "median_ms": 1.0026
           }
         }
       }
